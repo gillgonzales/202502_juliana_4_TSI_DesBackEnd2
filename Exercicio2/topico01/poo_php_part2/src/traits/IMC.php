@@ -50,6 +50,7 @@ trait IMC
         }
 
         return ($this->imc >= 18.5 && $this->imc <= 24.9);
+        //Esta incorreto, faltou classificar por faixas etárias.
     }
 }
 
