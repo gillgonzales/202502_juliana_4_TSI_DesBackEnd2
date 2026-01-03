@@ -13,13 +13,15 @@ return new class extends Migration
     {
         Schema::create('monitoramentos', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('paciente_id')
-                    ->constrained('users')
-                    ->cascadeOnDelete();
-            $table->foreignId('profissional_id')
-                    ->constrained('users')
-                    ->nullable()
-                    ->onDelete('set null');
+            $table->integer('paciente_id');
+            // $table->foreignId('paciente_id')
+            //         ->constrained('users')
+            //         ->cascadeOnDelete();
+            $table->integer('profissional_id')->nullable();
+            // $table->foreignId('profissional_id')
+            //         ->constrained('users')
+            //         ->nullable()
+                    // ->onDelete('set null');
             $table->date('dt_monitoramento');
             $table->time('hora_monitoramento');
             $table->enum('tipo', ['Diabetes', 'Hipertensao', 'Outra']);
