@@ -37,7 +37,7 @@ class UsuariosController extends ApiController
         try {
         $data = $request->validated();
 
-        if (isset($data['password'])) {
+        if (isset($data['password'])) {//DESCOMENTA A LINHA DO CAST DE PASSWORD HASHED PARA NÃO PRECISAR USAR BCRYPT
             $data['password'] = bcrypt($data['password']);
         }
 

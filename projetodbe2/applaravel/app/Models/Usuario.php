@@ -18,14 +18,14 @@ class Usuario extends Authenticatable
      * @var list<string>
      */
     protected $fillable = [
-        'nomeusuario', 
-        'dtnasc', 'sexo', 
-        'cpf', 
+        'nomeusuario',
+        'dtnasc', 'sexo',
+        'cpf',
         'telefone',
-        'email', 
-        'tipo_usuario', 
-        'password', 
-        'datacadastro', 
+        'email',
+        'tipo_usuario',
+        'password',
+        'datacadastro',
         'imagem'
     ];
 
@@ -48,7 +48,7 @@ class Usuario extends Authenticatable
     {
         return [
             'email_verified_at' => 'datetime',
-            //'password' => 'hashed',
+            // 'password' => 'hashed', //DESCOMENTA ESTA LINHA E NÃO PRECISA USAR BCRYPT NO STORE
         ];
     }
 }
